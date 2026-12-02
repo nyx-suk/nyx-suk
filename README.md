@@ -31,4 +31,4 @@ An autonomous business analytics agent. It answers variance, root-cause and tren
 ## Get in touch
 
 - LinkedIn: [Sukrutha Srigadde](https://www.linkedin.com/in/sukrutha-srigadde-93714039b/)
-- Email: [add your email here]
+- Email: sukrutha.srigadde@gmail.com
